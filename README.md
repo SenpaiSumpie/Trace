@@ -114,8 +114,9 @@ npm run dev
 ```
 
 Open http://localhost:5173 and ask something about the demo repository, which is indexed on
-startup. The [development guide](docs/development.md) covers using Claude and Voyage, connecting
-GitHub, running the tests and running the evaluation.
+startup. The [development guide](docs/development.md) covers using Claude and Voyage, running
+the tests and running the evaluation. To use your own repositories, follow the
+[GitHub App setup](docs/github-app-setup.md).
 
 **Tests:** more than 1,100 .NET tests (the integration tests use a real PostgreSQL), 138 web
 component tests and 18 browser tests. CI runs all of them, plus a small evaluation check.
