@@ -67,7 +67,8 @@ If a build fails with "file is locked by Trace.Api", a local API is running: sto
 1. Every acceptance item of the step passes, with a command and its output as evidence.
 2. `dotnet build`, all three test projects, and `dotnet format --verify-no-changes` pass. If
    you touched `apps/web`: lint, tests and build pass too.
-3. Docs are updated in the same commit: `README.md` status, `docs/open-questions.md` (add or
+3. Docs are updated in the same commit: `docs/status.md` (and
+   `README.md` when a result or limit it states has changed), `docs/open-questions.md` (add or
    edit rows; never delete a limitation that is still true), `docs/milestones.md` (tick only
    boxes that are fully true), and an ADR for any decision someone would later ask "why".
 4. Commit to `main` with a conventional message and push. End the message with

@@ -318,7 +318,7 @@ and neither should a count or a number that would identify it.
 ### 1. Find the snapshot
 
 Sign in to the application, install the GitHub App on the repository and press Index (the
-README's local setup). Then list the completed snapshots of the development database:
+[development guide's local setup](development.md#local-setup)). Then list the completed snapshots of the development database:
 
 ```sh
 docker exec trace-postgres-1 psql -U trace -d trace -c "SELECT s.id AS snapshot_id, r.owner, r.name, s.commit_sha, s.embedding_model, s.completed_at, (SELECT count(*) FROM source_chunks c WHERE c.snapshot_id = s.id) AS passages FROM index_snapshots s JOIN repositories r ON r.id = s.repository_id WHERE s.status = 'completed' ORDER BY s.completed_at"

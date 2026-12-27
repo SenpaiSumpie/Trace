@@ -4,14 +4,18 @@ Six milestones take TRACE from where it is to a finished v0.1 as the
 [handoff](TRACE_ENGINEERING_HANDOFF.md) defines it (Section 2). They have no dates: each one
 is finished when every box under "Done when" is ticked, and not before.
 
+**M5 is on hold (2026-12-27):** the owner does not want a monthly hosting bill. A static demo
+that replays saved runs, on free hosting, comes first; the order is in the
+[README](../README.md#limits-and-what-is-next).
+
 **Azure comes in at M5.** Everything before it runs on your machine at no monthly cost. The
 [Azure gate](#the-azure-gate) below says exactly what must be true first.
 
 | | Milestone | Status |
 |---|---|---|
 | M0 | Working slice | Done |
-| M1 | Measured answers | Next |
-| M2 | Issue to plan | Started (step 5 of 6) |
+| M1 | Measured answers | Done |
+| M2 | Issue to plan | Built; open boxes below |
 | M3 | A product you can use daily | Started (step 1 of 6) |
 | M4 | Safe to put online | Not started |
 | M5 | Live on Azure, with a demo | Not started; needs the Azure gate |
